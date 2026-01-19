@@ -16,6 +16,10 @@ A simple Shopify app that shows a custom message to customers after they complet
 - **Database**: MongoDB with Mongoose
 - **Frontend**: React
 - **Shopify**: OAuth, Webhooks, Post-Purchase UI Extension
+- <img width="1744" height="952" alt="image" src="https://github.com/user-attachments/assets/c924c35e-a030-459f-a110-9036eb1a7368" />
+<img width="1401" height="813" alt="image" src="https://github.com/user-attachments/assets/831fb60b-d93d-4234-bcc7-45c3994d7109" />
+
+
 
 
 
