@@ -1,0 +1,23 @@
+# Shopify App Configuration
+# Run: shopify app dev
+
+name = "Post Purchase Message App"
+client_id = ""  # Add your API key after creating app in Partners Dashboard
+application_url = ""  # Add your ngrok URL
+embedded = true
+
+[access_scopes]
+scopes = "read_orders,write_orders"
+
+[auth]
+redirect_urls = []  # Add: https://your-ngrok-url/api/auth/callback
+
+[webhooks]
+api_version = "2024-01"
+
+[[webhooks.subscriptions]]
+topics = ["app/uninstalled"]
+uri = "/api/webhooks/app-uninstalled"
+
+[pos]
+embedded = false
